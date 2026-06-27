@@ -1,0 +1,129 @@
+{
+ "as_of": "2026-06",
+ "note": "重點洞察與情緒判讀為建置時 AI 研判；新聞中介資料來自 Google News（台灣），均附原文連結。數據取自各資料集實際值。",
+ "insights": [
+  {
+   "tone": "pos",
+   "title": "已活化資產權利金挹注逾千億",
+   "detail": "已活化 251 案（設定地上權／委外／都更分回），其中地上權決標權利金約挹注 1,144 億，信義計畫區地標為主力。"
+  },
+  {
+   "tone": "info",
+   "title": "待活化資產仍逾 180 案",
+   "detail": "市有閒置／尚未利用土地建物 184 案、面積約 6.6 萬㎡ 待處分或活化，是盤點與招商的標的池。"
+  },
+  {
+   "tone": "info",
+   "title": "招標處分中 402 案、得標約 38 億",
+   "detail": "公開標租／標售 402 筆，累計得標金額約 38.3 億元。"
+  },
+  {
+   "tone": "info",
+   "title": "都市更新進行中 204 案",
+   "detail": "市有土地參與及財政局主導之都更案合計 204 件。"
+  },
+  {
+   "tone": "watch",
+   "title": "資產集中中正、中山、萬華",
+   "detail": "市有不動產案件以中正（163）、中山（138）、萬華（115）三區最多，活化盤點宜優先聚焦。"
+  }
+ ],
+ "sentiment": {
+  "pos": 6,
+  "neu": 0,
+  "neg": 4
+ },
+ "news_source": "Google News（台灣）",
+ "news": [
+  {
+   "date": "2026-06-23",
+   "source": "自由時報",
+   "title": "與輝達成為鄰居 北士科最後3席市有地招商",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MU2dCU0VYTVhhdmJpOVFJcW1ib0JmOENKc1dVSTMzeHpaeVY1ZDRqMjdQaGNxZGtaUFlsNEpaVFR2TENwR1NkVktLb2dpUExUYkJIRkJmLXg?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "北士科最後3席市有地招商、與輝達為鄰"
+  },
+  {
+   "date": "2026-06-13",
+   "source": "台灣新聞雲",
+   "title": "大都更時代再傳捷報！中山逸居公辦都更案招商順利評選出爐",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLV1A1cUFHYTZ6QUtjRllDTUxXX1VUTnp5a2hBZ1BsZF9kMmxVcnZFWUpYTklmQ0NSOG4xYS02ZnZvN1dIZ3pN?oc=5",
+   "topic": "土地活化",
+   "sentiment": "pos",
+   "summary": "中山逸居公辦都更案招商評選出爐"
+  },
+  {
+   "date": "2026-05-26",
+   "source": "好房網News",
+   "title": "專題／台北住三基準容積調至300％？專家：恐有難以逆轉的後遺症",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zT2NvUE1ZbDFYZHhXbUlGTVlMcEo5eGdyakc0Z2Z4ajIwbWxmcmVHbTNJS3pQME5lN2V3U2k3MkRRdVRySFVBOXFlRk52aWV0MnUyYjNidkpPQnhjTUxkazVYSkhrSGlrYW9v0gFwQVVfeXFMTmlrOGlIMHk1bWRTR3hYdDluLUNEbENwckx2aWlubnRscWJIMktuMXYyLTdsb1hQenhGV1ZkclRreU1JcDNqYkx6QUdSZ3FlZk1kTTJwNTc5Ynp5TlVHWDYyLVpPamVUbzAzSFB2Z3kxMw?oc=5",
+   "topic": "都市更新",
+   "sentiment": "watch",
+   "summary": "住三容積調至300%恐有後遺症"
+  },
+  {
+   "date": "2026-04-15",
+   "source": "中時新聞網",
+   "title": "民團轟蔣市府擬拋售聯開宅「變賣家產」 捷運局：需還1580億捷運債務",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81WGQ5LUhLbGNoc0R5UWhiTTFGWkdkV3hLeVBMckY3NjhIdnNoQ0FrbHVHWVBrTEgtZmp4WDhrSllKU0JnTjFOUGs3YWRnX3BKeTM0RnpoeHlkTzdGUjdR?oc=5",
+   "topic": "市有地標售",
+   "sentiment": "neg",
+   "summary": "民團轟拋售聯開宅「變賣家產」"
+  },
+  {
+   "date": "2026-04-13",
+   "source": "好房網News",
+   "title": "北市調整聯開宅政策：部分出售兼顧捷運財務壓力與居住需求",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WNW5HcW1KcXgydGRBWFpvNWRRelg3ck9iX3NBaHhUamY2NzFRS21ybGYxQ3hDczZELUU2Yjl1Z2YzOEdEQVhsUldmdy1mWnBpMFlodG0xS0JsNzJYUHZza2tVWDh4cE5WNGNN0gFwQVVfeXFMT2FGdmh2UldhcFVJYUkzdkRYa2RRM1MzU3FSZnBZeUNqZnNPeWJicTdYUWRJdEdqcjRHS2pqM0NWbnkxNlhWdzFsd3dXWFNYYl9oYXF3NmhwRmJGaGlNbktaOWJTYjQ1Uzl2ZUhRQVVWdg?oc=5",
+   "topic": "市有地標售",
+   "sentiment": "neg",
+   "summary": "北市調整聯開宅政策、部分出售引議"
+  },
+  {
+   "date": "2026-03-05",
+   "source": "gov.taipei",
+   "title": "蔣市長出席信義區行政中心舊址設定地上權案上梁典禮 市有土地活化為臺北市金融商務廊道再升級",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDVSUXNiT1JLWDlaRWkwX2NUdGtLTXJ6ZUFSZVNYZlcteEYwYzNObU82QVlfbUtoTE0ybWR5ZHNTNkxnV3dDZEotNGdtQW1Ed2ROaDlmT1JmTUJoRjhVckQ3NWNfclJvYzhiVkxSUjhfa19UMlcybDhCMGJZREJCWllwRURVN1VCeEpoaUpGazR4cjQtY29HZktyU2tQOVFh?oc=5",
+   "topic": "土地活化",
+   "sentiment": "pos",
+   "summary": "信義行政中心舊址活化為金融商務廊道"
+  },
+  {
+   "date": "2026-01-30",
+   "source": "自由時報",
+   "title": "台北永春街都更300違占戶卡20年 市府跨局處小組研擬安置計畫",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xWUlRaS1PdGJiTE5GQ3NUZFgwSmwzcXJxdElDT2tlNWJ3ZmNDdDhjMXBIc2dEVUtXdUZ0S0F0NDV1YmJzUHd3UWVSWW5ITWQ3R0dZRDJkZE0xaW5xY0czNjdiMDFZMTjSAWxBVV95cUxPcHJkRE1wcS1KeUNhdlhZNGtPejJybHJpYTJtb1pnR0ZrX0Zhc2Q5bkwtaDFqd3pIeDhmMS03NlpIVjVoQ05veERqazRHaUtHamVBaXNjOEVOMDFuam1wVktpdjJ3S0xYQlNTTWo?oc=5",
+   "topic": "都市更新",
+   "sentiment": "neg",
+   "summary": "永春街都更300違占戶卡20年"
+  },
+  {
+   "date": "2026-01-13",
+   "source": "UDN",
+   "title": "眾所矚目！台北市議會舊址地上權回饋北市府8層樓 下半年將招商",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KaTV6clBpSlJfYzFubjhCMFVaUjFSMWhGeDQ5OW9tX0gyVi1INmlKV2tld1M2NmxGdDlIUFZNdUpseGxEckxVZS1feS1ZLWZv0gFWQVVfeXFMUERyc2NycV9mTXZ6bGRMTW9ydGgzb3FXaWpneks5NWJKMmdTY19FZHVRXzJDUkx6NW82ZnJWeDIydGl3anVweDR4c242VFJPSlRUT19wTWc?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "市議會舊址地上權回饋北市府8層樓、下半年招商"
+  },
+  {
+   "date": "2026-01-13",
+   "source": "UDN",
+   "title": "公私協力點燃城市活力 台北今年規劃招商引資300億",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vcDNfS0hOZHBHQlBKV1RhY3gyTmlpM003VjVheDRrLXhZSTItYjY2VlkzaUUtb3JjeThyU0ZnN3A2SEpzY0hWZjlORF9aX09V0gFWQVVfeXFMUEk0Mk9ScXpmVGJFUlFkQjJFYTJGc3laaUZlNjYwaGZXcFlreXVKWXEwWng3YXNRc3Nzc3RWczNJUW13aUZTdmNVYmRERmtpNkZzMGF4X0E?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "北市今年規劃招商引資300億"
+  },
+  {
+   "date": "2025-12-31",
+   "source": "富比士地產王",
+   "title": "年底雙響炮 北市公辦都更破千億 2 案招商衝刺",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iQ19VMHMydy1IRUhxRVFIMDhXTFNrN1V5WWRqM1F3RVNwZjhxOTZiSGtsVk1tUmJmQTZRQldaTERBUjZrbVRNaQ?oc=5",
+   "topic": "都市更新",
+   "sentiment": "pos",
+   "summary": "北市公辦都更破千億、2案招商衝刺"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "fetched_at": "2026-06-26T17:04:44.831Z",
+  "source": "臺北市資料大平臺 https://data.taipei (臺北市政府財政局)",
+  "datasets": [
+    {
+      "key": "kuaibao",
+      "title": "臺北市各項稅收快報（初步數字）",
+      "changed": "2026-06-02 09:46:29",
+      "updateFreq": "每1月",
+      "rows": 406,
+      "detailUrl": "https://data.taipei/dataset/detail?id=cbb73001-5fdd-407c-a795-0115da44415c"
+    },
+    {
+      "key": "budget_cum",
+      "title": "臺北市各項稅捐實徵淨額與預算數及上年同期比較－累計數（按月）",
+      "changed": "2026-06-11 08:36:58",
+      "updateFreq": "每1月",
+      "rows": 1848,
+      "detailUrl": "https://data.taipei/dataset/detail?id=b5613a9c-8978-4fd5-a939-92af8101bf73"
+    },
+    {
+      "key": "district_land",
+      "title": "臺北市地價稅開徵概況(按納稅義務人性別分)",
+      "changed": "2026-03-06 14:15:26",
+      "updateFreq": "每1年",
+      "rows": 12,
+      "detailUrl": "https://data.taipei/dataset/detail?id=e7ffcef2-4318-429e-9bcd-be17a8d305dd"
+    },
+    {
+      "key": "district_house",
+      "title": "臺北市113年度房屋稅開徵概況 按納稅義務人性別分",
+      "changed": "2025-08-18 14:19:08",
+      "updateFreq": "每1年",
+      "rows": 12,
+      "detailUrl": "https://data.taipei/dataset/detail?id=3ef2a875-f95a-457e-84ae-9f25599663d9"
+    }
+  ]
+}

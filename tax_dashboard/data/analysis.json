@@ -1,0 +1,138 @@
+{
+ "as_of": "2026-06",
+ "note": "重點洞察與情緒判讀為建置時 AI 研判；新聞中介資料來自 Google News（台灣），均附原文連結。數據取自各資料集實際值。",
+ "insights": [
+  {
+   "tone": "info",
+   "title": "5月房屋稅開徵挹注稅收",
+   "detail": "5月單月實徵159.2億、占全年預算59%，推升累計實徵達287.5億、較上年同期增5.8%。"
+  },
+  {
+   "tone": "pos",
+   "title": "北市房地三稅逆勢成長",
+   "detail": "土地增值稅累計年增12.8%、契稅+26.3%，與全國前5月土增稅年減約9%形成對比，呼應輿情「北市房地三稅全上揚」。"
+  },
+  {
+   "tone": "watch",
+   "title": "土增稅達成率仍偏低",
+   "detail": "土增稅雖年增12.8%，累計達成率僅40.6%、為主要稅目最低，顯示交易回溫但尚未達預算步調。"
+  },
+  {
+   "tone": "info",
+   "title": "地價稅季節性偏低",
+   "detail": "地價稅累計2.6億、達成0.9%，因主要於11月開徵屬正常；惟年增-21.5%可續觀察。"
+  },
+  {
+   "tone": "info",
+   "title": "娛樂稅政策轉向",
+   "detail": "自115年起演唱會、電影、球賽陸續免娛樂稅（輿情），娛樂稅占整體稅收不及1%。"
+  }
+ ],
+ "sentiment": {
+  "pos": 5,
+  "neu": 2,
+  "neg": 4
+ },
+ "news_source": "Google News（台灣）",
+ "news": [
+  {
+   "date": "2026-06-25",
+   "source": "好房網News",
+   "title": "政院釋利多　婚育家庭更幸福！育兒免稅額增50%　房屋稅、地價稅也減免",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wN19hd1c0Vk5NNEFHcmhlS0lFQzVzX0lCUk9hVEliRjY3Vi1QWjUycjRuS0txXzZMWEd5bFpaaHd4eHNTMjg5TVFxQkdXd2staXlxa0tSSFZILU9wZkNZeWpsR2tPSHJpVi000gFwQVVfeXFMTldqbF9kbDJMQ2xpcmFDdC1WMmtOSHRhWlF1bDlMblBPY21PUjV3VExDTllHTzl1bVVuYVZGcE84WEpEWTVaTklaMG1Db1FQYVFHVW1rTWlBcWRhTUZxRG5DNTJick1FY3NxT2ozZVFUcg?oc=5",
+   "topic": "房屋稅地價稅",
+   "sentiment": "pos",
+   "summary": "政院推育兒免稅與房屋稅、地價稅減免"
+  },
+  {
+   "date": "2026-06-23",
+   "source": "UDN",
+   "title": "三圓欠繳台北市房屋稅4,631萬元 遭禁止處分登記不動產",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aYUlIQWxOOEZHWE5Lc3ZwRUZiOTNHbzJnWldJMENxZG1XbWk0M3cxX2VwZ0JQYUlBSU4xVUtiM1lOZFYxd2ZTMzZCTmtRV2hm0gFWQVVfeXFMUFRzM0FkMjB3c2tneEhQaGdkbVFJb1NIUTVTTjM3N28wbTFjSTdnOXJITlYwUjJzaGY2c29FalA5dlpET2lla0tlVmMxcUtvU0hLcUQ1cmc?oc=5",
+   "topic": "房屋稅地價稅",
+   "sentiment": "neg",
+   "summary": "三圓欠繳房屋稅4,631萬遭禁止處分不動產"
+  },
+  {
+   "date": "2026-06-17",
+   "source": "UDN",
+   "title": "二凍三升…房屋稅基重評 新屋稅負增",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wNm56VjRKNVVsMTU5aG52enpjaV9NRm9kVW56R3dDeTBTYlQ1US1lUDZmdl93VEFzUEJfNXNhRjd2cjBoNnA2a0pzWlZkSFlZ0gFWQVVfeXFMTUhqVlhadWVjX09wVHN5SlpaQV9UWTRlR2FDOS0zYTN0RmF4S0twSnQyZWlXRE9fRGp6S1UxZXh5MDYwNnpCODQ0aG53TmF0SE8yLWJCUnc?oc=5",
+   "topic": "房屋稅地價稅",
+   "sentiment": "watch",
+   "summary": "房屋稅基重評「三升兩凍」新屋稅負增"
+  },
+  {
+   "date": "2026-06-17",
+   "source": "壹蘋新聞網",
+   "title": "桃市新任地稅局長倪永祖宣誓就職 張善政期勉持續精進稅務服務品質",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzNFaXNIN2lJb25FUGpvbGZNTF9wNUtiendMaEZUckFSa0VrZEJLRnQ0alNkZkZ6a3cwRHVtaC1uTXJqSFMzUzJGZ24xYll0dmhURFlEZXdFZ1cxS1FUV0tEeV9jLVlQWlZnMTR4VVluSFBiODhyS2NoaWhQYWNZdw?oc=5",
+   "topic": "稅捐稽徵",
+   "sentiment": "pos",
+   "summary": "北市房市數據相對抗跌、打臉中南部"
+  },
+  {
+   "date": "2026-06-15",
+   "source": "自由時報",
+   "title": "房市真的冷了？契稅連3紅、房地合一稅卻衰退 最新稅收數字洩真相",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FVGs3QndKQWJHc0JYRHp4QVNnTlRva2ZHQkNpU1JuYThYbGlBdjNPWV94WGszU2xyWHNBSk40YzVCa2lHZHdmVmktbjFRWkN3?oc=5",
+   "topic": "土增稅契稅",
+   "sentiment": "info",
+   "summary": "契稅連3紅、房地合一稅卻衰退"
+  },
+  {
+   "date": "2026-06-12",
+   "source": "好房網News",
+   "title": "夫妻共有房地　留意稅率",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FVEF2aXl0czBORWRMREJ2dlUyZVZIZzlUdHduUVV6NVJOWEppUXF0bUhXUTdNRHJ2ZENkbHRQQ1J1ZVZFTW1EYzFzM0RGeGRvQy1nYUtScHByZW5saFY1M1BDTUhjbG00Rjdz0gFwQVVfeXFMTnA1UDgtenZTR1ZpT3ZvVzZTTVloUmR4VnNuTGlma1BCeEhXUFYyUk5wR2VQeS1HLV9Gb1A0SFcxaElzZ2g3T2JabnRpRDBkMHVWU3ZjemVQRVdlbmJFRkFIWFRVUUtDUEp1aGtyQkctUQ?oc=5",
+   "topic": "房屋稅地價稅",
+   "sentiment": "watch",
+   "summary": "土增稅僅達標84%、留意縮水重劃區"
+  },
+  {
+   "date": "2026-06-12",
+   "source": "台灣房屋",
+   "title": "前五月總稅收1.42兆 歷年同期最佳",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ORGFyWkRmOE1xa2tvZ3dGdUw1LXFGZU5ZbEo3WjVubnZOUDdjSnl4UVF6NjRZUFBwWUxNcGpQUUhxTHh6V2JtUV9YOEpJUHVwR19VSzF3MFEzY1VHaDNVcnlrVms?oc=5",
+   "topic": "稅收",
+   "sentiment": "pos",
+   "summary": "前5月全國總稅收1.42兆、歷年同期最佳"
+  },
+  {
+   "date": "2026-06-10",
+   "source": "Storm.mg",
+   "title": "桃園地稅局長換人！前北市稅捐處長倪永祖接任 | 王維傑 | 地方新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTTW5MTGdUWkVMUVowQ213MjZ2Q3VJeG5rSlZIa2UzcXV1VVpIWWhLaF96cWhKbVRYcVc1QVRiSG9jaWg2YldyekxkS1RFdw?oc=5",
+   "topic": "稅捐稽徵",
+   "sentiment": "neg",
+   "summary": "房地交易量縮、前5月土增稅年減近9%"
+  },
+  {
+   "date": "2026-05-28",
+   "source": "gov.taipei",
+   "title": "115年房屋稅繳納期限至6月1日止 提醒民眾如期繳納",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeV9qUVFFbG5qVk1SRGFTUDN3cW5vVk1NTFNsMFdJOWFqQkRpc1pyVjVnSzZUX3ZfX1JpcmJhOElERjJWLUxlYWhWX3hycmtaNGJET3pNc1h6MHJqeVZVOTNjeGVoaFo3VGEwS3hIbWJsTmpEWnlYeGZEUUtjcEZ3Wmg4VjdPZldacHN3VHFHWi1xU1RfRkpfbXpmWHhNNlRG?oc=5",
+   "topic": "稅捐稽徵",
+   "sentiment": "info",
+   "summary": "北市推電子稅單與行動繳稅回饋"
+  },
+  {
+   "date": "2026-05-19",
+   "source": "好房網News",
+   "title": "房市準備噴「或僅是止跌」？他看關鍵數據：房價開始找到支撐",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JYS15dmFWVnJMYXloVm1JdThHZ19JamZETVlSWm80TTd1eWlYYVZyTE81cHRQZVNJSDgyelZHd3FISHF3SzFybWlKekthMmZGZk94SGdCdGJTQUZKQlVvTGV3Q2VuMnFZWjFB0gFwQVVfeXFMTlExZDlRY1dNd2xjMnBTeTZuWTlyc1pGNjFLbzNiSkNVZlJQSHFmcG56QWVFRUFJZkRaLThibDFZQU1STy01NnlxVTVsN2ZVZDNtX3RsYXk3cWljSy1FaWFJLVB6TXp3bk00RUJPbHpHWQ?oc=5",
+   "topic": "土增稅契稅",
+   "sentiment": "pos",
+   "summary": "北市娛樂稅喊停、演唱會電影球賽免稅"
+  },
+  {
+   "date": "2026-04-29",
+   "source": "波新聞",
+   "title": "房屋稅將於5月1日開徵 多元管道輕鬆繳納",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03OTI0emVXUzZzamw4WnJVSFIwLURTcW9YUlk3b2F5Z2l3R1g3bkFzd2FuOVFEYkNPbUNfclE1YVBMMUNBTGxBMFZaMVNobmFVeGJiVUFsV19zbGdNRFk1aE5ZNA?oc=5",
+   "topic": "稅捐稽徵",
+   "sentiment": "pos",
+   "summary": "房地三稅北市全上揚"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>促參透明資料庫 · 臺北市財政局開放資料</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="suite"></div>
+
+  <main class="wrap">
+    <div class="page-head">
+      <div>
+        <h1>促參／BOT 透明資料庫</h1>
+        <div class="sub" id="period">載入中…</div>
+      </div>
+    </div>
+
+    <section class="grid grid--kpi" id="kpis" aria-label="重點指標">
+      <div class="skeleton">載入中…</div>
+    </section>
+
+    <section id="insights" style="margin-top:14px"></section>
+
+    <section class="grid grid--2" style="margin-top:14px">
+      <div class="card">
+        <div class="block-head">
+          <h2 class="card__title">各促參類型 · 件數與民間投資</h2>
+          <div class="legend">
+            <span><i style="background:var(--c1)"></i>民間投資（億元）</span>
+            <span><i class="line" style="background:var(--gold)"></i>件數</span>
+          </div>
+        </div>
+        <div id="typeBar" class="chart" style="height:300px"></div>
+      </div>
+      <div class="card">
+        <div class="block-head">
+          <h2 class="card__title">各辦理階段 · 案件數</h2>
+          <div class="legend">
+            <span><i style="background:var(--c1)"></i>已結案</span>
+            <span><i style="background:var(--c3)"></i>履約中</span>
+            <span><i style="background:var(--c5)"></i>規劃辦理中</span>
+          </div>
+        </div>
+        <div id="stageBar" class="chart" style="height:300px"></div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:14px">
+      <div class="block-head">
+        <h2 class="card__title">★ 監督視角 · 權利金回饋率（權利金累計 ÷ 民間投資）</h2>
+        <span class="card__hint" id="fbHint"></span>
+      </div>
+      <div id="feedback" class="chart" style="height:420px"></div>
+    </section>
+
+    <section class="card" style="margin-top:14px">
+      <div class="block-head">
+        <h2 class="card__title">已簽約案件清單</h2>
+        <div class="controls">
+          <select class="field" id="typeSel" aria-label="促參類型篩選"></select>
+          <select class="field" id="orgSel" aria-label="辦理機關篩選"></select>
+          <input class="field" id="search" type="search" placeholder="搜尋計畫 / 廠商…" aria-label="搜尋">
+        </div>
+      </div>
+      <div class="table-wrap"><table class="data" id="caseTable"></table></div>
+      <div class="card__hint" id="caseCount" style="margin-top:8px"></div>
+    </section>
+
+    <section class="card" style="margin-top:14px">
+      <div class="block-head">
+        <h2 class="card__title">市有土地活化地圖 · 設定地上權案</h2>
+        <div class="legend" id="mapLegend">
+          <span><i style="background:#0B3D6B"></i>已啟用</span>
+          <span><i style="background:#C8A04B"></i>興建／規劃中</span>
+          <span style="color:var(--text-muted)">圓圈大小＝決標權利金</span>
+        </div>
+      </div>
+      <div id="map" style="height:460px;border-radius:var(--radius);overflow:hidden"></div>
+      <div class="card__hint" id="mapHint" style="margin-top:8px"></div>
+    </section>
+
+    <section class="card" style="margin-top:14px">
+      <div class="block-head">
+        <h2 class="card__title">地上權專區 · 市有非公用土地設定地上權</h2>
+        <span class="card__hint">含新光三越 A9、艾美酒店、遠東百貨等地標案件</span>
+      </div>
+      <div class="table-wrap"><table class="data" id="superTable"></table></div>
+    </section>
+
+    <section class="card" style="margin-top:14px">
+      <div class="block-head">
+        <h2 class="card__title">市有財產委託經營</h2>
+        <div class="controls">
+          <input class="field" id="entSearch" type="search" placeholder="搜尋案件 / 機關 / 受託單位…" aria-label="搜尋委託經營">
+        </div>
+      </div>
+      <div class="table-wrap"><table class="data" id="entTable"></table></div>
+      <div class="card__hint" id="entCount" style="margin-top:8px"></div>
+    </section>
+
+    <section id="opinion" style="margin-top:14px"></section>
+
+    <div class="source" id="source"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/map.js"></script>
+  <script type="module">import { mountAnalysis } from '../shared/insights.js'; mountAnalysis();</script>
+</body>
+</html>

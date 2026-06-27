@@ -1,0 +1,125 @@
+{
+ "as_of": "2026-06",
+ "note": "重點洞察與情緒判讀為建置時 AI 研判；新聞中介資料來自 Google News（台灣），均附原文連結。數據取自各資料集實際值。",
+ "insights": [
+  {
+   "tone": "pos",
+   "title": "公共債務大幅下降",
+   "detail": "債務未償餘額由93年度高峰1,805億降至115年5月的498億，累計減少逾7成。"
+  },
+  {
+   "tone": "pos",
+   "title": "每人負債貼近2萬目標",
+   "detail": "平均每人負擔公共債務20,499元，呼應財政局「今年降至2萬」目標（輿情）。"
+  },
+  {
+   "tone": "info",
+   "title": "歲入逾7成來自稅課",
+   "detail": "114年度歲入決算2,326億，其中稅課收入1,647億、占約71%。"
+  },
+  {
+   "tone": "info",
+   "title": "教育為最大支出",
+   "detail": "政事別支出以教育670億最高，其次交通225億、社會福利184億。"
+  },
+  {
+   "tone": "info",
+   "title": "市有財產逾11兆、土地占96%",
+   "detail": "114年度市有財產總額11.63兆，其中土地及土地改良物11.19兆。"
+  },
+  {
+   "tone": "watch",
+   "title": "減債與追加預算並存的討論",
+   "detail": "市府稱4年減債逾400億（輿情），惟追加預算占比與普發現金議題引發財政紀律討論。"
+  }
+ ],
+ "sentiment": {
+  "pos": 4,
+  "neu": 2,
+  "neg": 3
+ },
+ "news_source": "Google News（台灣）",
+ "news": [
+  {
+   "date": "2026-06-03",
+   "source": "中時新聞網",
+   "title": "北市 9年僅3案 民代籲推機關冠名制",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4b0hBaGxETlZjbV9WSFFTZVJ2TFlnSVN5TExoV2ZTcnJrQ2cwRHd1VDdDdFVZeDZ5SE1FZV9XWlBaTlNrUDJ0Z19aV1d5cWpselh4cVQ1c2FCend5MVhOVEdRMDdFNGVDTlZZ?oc=5",
+   "topic": "市有財產",
+   "sentiment": "watch",
+   "summary": "市有資產9年僅3案活化、民代籲推冠名制"
+  },
+  {
+   "date": "2026-06-02",
+   "source": "MSN",
+   "title": "不普發現金 17案遭綠暫擱 北市府揭沉重財政壓力",
+   "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOaEVjYmcxSnNRMDdXVm1OYzcwdHhBWU1wOURsb3ZaaGxoT1FkaWFXQzVDTEJmWW5KMlFhZ2xkSG8yQV8yUm5VUFdUbmpPWnZnTml1YnQxd0h1a0taRmNCalowZ2cwQ21lc3pwdlVsTFdKcEJJR1NUMkZCRWttUHh3c1FwQjRGOVo2aW84LUdqNnF6aUEtRTZEYzdvQ1hGMzFMTHEtWjV6TjQtRTBlcUgxazV6MkNWT0w3c0QzRWU5V3BqeDVZZEdCRXlIeU16Y05KOEotNXdGS1JIcWZtcnZXeHJZVFB5cXJzT29xOEtRU01TY0pBdjI1R0hvVFMyTXNOeXpBa2xsT0Nkc1JSaWgyc1NSVEEwWmZtdk95cHRiSzY2VUY3LWRGQkpWR1A0NzlGbHRldDVfVVNueG5KMUdwTXhETEdnYkFJWkxNbFdBZjJEVUVSMjlyXzhBZDJ3a1VESkQ4MmVlSEhMSFNxdUhKZGg0SHFRVXEtYlNncTVvNEpUeUF4djZQdmlyRDVuZHl4ZW1SSlVSX1hPOGhhRU9HbnIwV0RVZFJRbmpCUDhGUzZqdWwyUHg0T3FLMXcwTHZDZGtpTThUT3Z0d3NmcTFZclppQ2UxbF9BUDF1bVR4aS03eF95WEVXVUluUkZrdw?oc=5",
+   "topic": "財政紀律",
+   "sentiment": "neg",
+   "summary": "不普發現金17案遭擱置、北市府揭財政壓力"
+  },
+  {
+   "date": "2026-05-29",
+   "source": "好房網News",
+   "title": "新北8年活化423處市有資產　節省535億元打造社宅、公托與長照空間",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzSmtBUnNaRTh4U2dCOFFjT05ZeXJvbjlaU3RUaWM2d3JfdnJYYjhjWEZiU1RGMDhzRTlvd2xWV1JhZlJrRHBsVXBwSzhaODdrck12Si13ek10ZWxzUEl1RjdHeGlKOVNReTBN0gFwQVVfeXFMTWRKbUFrelEzd2EzaElqbUppN3V2Q3BCU01uLV9kVm5FNGJ1OFFxUEFUY0IwTmlZdVpTRmdEclpTcUJYNzZwaEtLLURlVU5Ud0ZLM0ZDcnNzdy14ODhST0xONlN5MC1HR1lNU0hWcV9ZMg?oc=5",
+   "topic": "市有財產",
+   "sentiment": "info",
+   "summary": "新北8年活化423處市有資產、節省535億"
+  },
+  {
+   "date": "2026-05-22",
+   "source": "gov.taipei",
+   "title": "北市雙冠王! 營利事業銷售額連4年成長創新高 4年減債400億元達標",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWtobDVaNEF2Z2daVWxYN1lVUzJlOHhXejNpZEpHSG9lQjlhek9sV2s4Ql9FSFpxX0QtNHJZQVZ5dFBpUlpIMzVnTFFKWkZGM3Fha0pMM3poT2xyTXhRd3NGT21vNGNFYTdKNVV2UF82TnN4b1Fib0FaQW5xM29FSEp3UDVPMkQxNkZYN0tNbjZtY25qaHFYNWpBN3NSbzk3?oc=5",
+   "topic": "公共債務",
+   "sentiment": "pos",
+   "summary": "北市營業額連4年成長、4年減債400億達標"
+  },
+  {
+   "date": "2026-05-06",
+   "source": "經濟日報",
+   "title": "臺北市府追加預算超額減債430億 蔣萬安：穩健財政投資教育與交通未來",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiX0tpZU1iT2JEUHVaOFZqUGtEYVBRUzhlcjY1b01iQllhczNYcGhLTWxlcEVTNmg0cDh5UmFwa3lPWGEyTUFQNkJZZ0VhbUowUzBzMHl3QkYxZ9IBX0FVX3lxTFBNRVpsWTAyZUFHNXBDbzdZQkNvZHUxZjVrdl9iUDJ4SnJCbEJPd3lmNWdhZXZiS09WMkRwNzVycmxVVDkzRWZsb2RLTEJObDUwV3hzYVdGX1Q0RjNYN0hv?oc=5",
+   "topic": "預算歲入",
+   "sentiment": "pos",
+   "summary": "追加預算超額減債430億、蔣萬安稱穩健財政"
+  },
+  {
+   "date": "2026-05-06",
+   "source": "自由時報",
+   "title": "北市府追加預算323項占總預算16％ 藍營議員看不下去質疑財政紀律",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsRmxoandoVUVfYktqaEFDSHg0VlJBVG5JM09FeTNDUkhNdkJaazlXZ0VPVkRvazdFTS1NemdBcDFWcVZ4UDVZUVpwdTBTVWZzSmlPLWkwWHI3RkZtcFBPX2g5bjlNNUo5TXfSAW9BVV95cUxOS0FEc0FHZzVDd29hQVVrcGN0RDBWSWw1RC12SFdwNm5vUjN6ZUwxb1ZKd3NsSEV1OGpuZDF6TUNscVRwVVpuSFJzdlVabGNHNjBCeHFTU0FSMU8wOWlRMlhwSmFCTkJSMXA1TFc2WW8?oc=5",
+   "topic": "預算歲入",
+   "sentiment": "neg",
+   "summary": "追加預算323項占總預算16%、議員質疑財政紀律"
+  },
+  {
+   "date": "2026-04-24",
+   "source": "梅花新聞網",
+   "title": "114年度總決算賸餘1021億 連9年有賸餘 卓揆稱「這是好紀錄」",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XbE1kcWxBUTY4S0U2a0NZTjRUMGh4Z2FjOUhtal9hOXF0blAtQk5XTzhwU3daRHl1dlpZcDA3UnR1ZmFXdVJyc05BaTFzYURQQlFOOFlWeG0?oc=5",
+   "topic": "財政紀律",
+   "sentiment": "pos",
+   "summary": "114年度總決算賸餘1,021億、連9年賸餘"
+  },
+  {
+   "date": "2026-04-07",
+   "source": "自由時報",
+   "title": "北市府追加歲入預算456億 統籌分配稅款占463億",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XckNCeVl4ZzE0MHpVeDFIaXJWNXU5X0ppNlJwM0V5YUxXWi1zcUFqcmRrU0hEb19lOTRGM2VfZGJaaW5UZnJLTE1KLWJhRnpqM2tLdzlnNERLRHBMQ1VnQl9kQ2J6cUnSAWxBVV95cUxQYXI0Vm5wX3pocXRYR2NKRUlOVWNHWWVpdkpLYkVtNE5oX0hiVWNYUjJKVG9RcHdhYVJQSlNQMzdINXMyNWExbmQxSDFwT2RfV1NkU2JtVjZhOHFMd0NJZXM5LVBrRnVWSHhOU0E?oc=5",
+   "topic": "預算歲入",
+   "sentiment": "info",
+   "summary": "北市追加歲入預算456億、統籌分配稅款占463億"
+  },
+  {
+   "date": "2026-01-13",
+   "source": "自由時報",
+   "title": "北市人均負債降 財政局提目標：今年降至2萬",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RTVBudkhQTDNFNUo2aUlydnRsaGZUWTFPcHhkZW92akt5aU15QnBTVFZsVGlna2N2Y2FKZEJjX1VQcVo4OEJOMlc5Vy16TnZkZHBaQnRZaG1tMWUyeDRWMm5uZkVzM1BpUFHSAW9BVV95cUxQYUhFZWVEYnVYZmJLbnlfM3BkV2JCQkQ2UG9vQWlTWndzV2NkZlRiNEh6RWlPa09EQndwckpOd0JhRXdReGNnWGJZZ2dwVDA2b3czTHNNd2hiLUpYMGtqdG9sRVRveDVjOWtvT0RyNTA?oc=5",
+   "topic": "公共債務",
+   "sentiment": "pos",
+   "summary": "北市人均負債下降、財政局目標今年降至2萬"
+  }
+ ]
+}

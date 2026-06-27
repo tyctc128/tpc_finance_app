@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>市庫健康 · 臺北市財政局開放資料</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="suite"></div>
+
+  <main class="wrap">
+    <div class="page-head">
+      <div>
+        <h1>臺北市市庫健康</h1>
+        <div class="sub" id="period">載入中…</div>
+      </div>
+    </div>
+
+    <!-- Hero KPI -->
+    <section class="grid grid--kpi" id="kpis" aria-label="市庫重點指標">
+      <div class="skeleton">載入中…</div>
+    </section>
+
+    <section id="insights" style="margin-top:14px"></section>
+
+    <!-- 1. 錢從哪來 -->
+    <section class="band" style="margin-top:22px">
+      <h2 class="band__head">錢從哪來？</h2>
+      <p class="band__lead" id="leadRevenue">本市每年的歲入由稅收與各項收入組成。</p>
+    </section>
+    <section class="grid grid--2" style="margin-top:6px">
+      <div class="card">
+        <div class="block-head"><h3 class="card__title">歲入結構占比</h3><span class="card__hint" id="structHint"></span></div>
+        <div id="struct" class="chart" style="height:300px"></div>
+      </div>
+      <div class="card">
+        <div class="block-head">
+          <h3 class="card__title">歷年預算 vs 決算</h3>
+          <div class="legend">
+            <span><i style="background:var(--c2)"></i>預算</span>
+            <span><i style="background:var(--c1)"></i>決算</span>
+            <span><i class="line" style="background:var(--gold)"></i>超（短）收</span>
+          </div>
+        </div>
+        <div id="budget" class="chart" style="height:300px"></div>
+      </div>
+    </section>
+
+    <!-- 2. 錢怎麼花 -->
+    <section class="band" style="margin-top:22px">
+      <h2 class="band__head">錢怎麼花？</h2>
+      <p class="band__lead" id="leadSpend">市府的支出依政事別分配到教育、社福、交通等各項服務。</p>
+    </section>
+    <section class="card" style="margin-top:6px">
+      <div class="block-head"><h3 class="card__title">各政事別支出（本年支付數）</h3><span class="card__hint">單位：億元</span></div>
+      <div id="spend" class="chart" style="height:440px"></div>
+    </section>
+
+    <!-- 3. 欠多少 -->
+    <section class="band" style="margin-top:22px">
+      <h2 class="band__head">欠多少？</h2>
+      <p class="band__lead" id="leadDebt">公共債務反映市庫長期的舉債情形。</p>
+    </section>
+    <section class="grid grid--2" style="margin-top:6px;grid-template-columns:1fr">
+      <div class="card">
+        <div class="block-head"><h3 class="card__title">歷年公共債務未償餘額（82年度起）</h3><span class="card__hint">單位：億元</span></div>
+        <div id="debt" class="chart" style="height:320px"></div>
+      </div>
+    </section>
+
+    <!-- 4. 家底 -->
+    <section class="band" style="margin-top:22px">
+      <h2 class="band__head">市庫的家底</h2>
+      <p class="band__lead" id="leadAssets">市有財產是全體市民共有的資產。</p>
+    </section>
+    <section class="grid grid--2" style="margin-top:6px">
+      <div class="card hero-card">
+        <div class="kpi__label">市有財產總額</div>
+        <div class="hero-num" id="assetTotal">—</div>
+        <div class="kpi__sub" id="assetSub"></div>
+      </div>
+      <div class="card">
+        <div class="block-head"><h3 class="card__title">財產項目構成</h3><span class="card__hint">單位：億元</span></div>
+        <div id="assets" class="chart" style="height:280px"></div>
+      </div>
+    </section>
+
+    <section class="band" style="margin-top:22px">
+      <h2 class="band__head">輿情怎麼看？</h2>
+      <p class="band__lead">財政表現也反映在公共討論中 —— 減債成果、追加預算與財政紀律是近期焦點。</p>
+    </section>
+    <section id="opinion" style="margin-top:6px"></section>
+
+    <div class="source" id="source"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+  <script type="module">import { mountAnalysis } from '../shared/insights.js'; mountAnalysis();</script>
+</body>
+</html>

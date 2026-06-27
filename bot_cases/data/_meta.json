@@ -1,0 +1,46 @@
+{
+  "fetched_at": "2026-06-26T14:53:57.260Z",
+  "source": "臺北市資料大平臺 https://data.taipei (臺北市政府財政局)",
+  "datasets": [
+    {
+      "key": "contracts",
+      "title": "臺北市政府依促進民間參與公共建設法辦理之已簽約案件明細表",
+      "changed": "2026-06-17 11:08:53",
+      "updateFreq": "每3月",
+      "rows": 223,
+      "detailUrl": "https://data.taipei/dataset/detail?id=55e72e92-61ae-49e4-81f3-a6c17a07f51d"
+    },
+    {
+      "key": "superficies",
+      "title": "臺北市政府財政局辦理市有非公用土地設定地上權案(已簽約)一覽表",
+      "changed": "2026-06-12 14:56:21",
+      "updateFreq": "不定期更新",
+      "rows": 17,
+      "detailUrl": "https://data.taipei/dataset/detail?id=547b4eb7-acd2-4eac-983e-bf0eae5d6b93"
+    },
+    {
+      "key": "stat_all",
+      "title": "臺北市政府辦理民間參與公共建設案件統計表",
+      "changed": "2026-06-12 11:54:46",
+      "updateFreq": "每3月",
+      "rows": 6,
+      "detailUrl": "https://data.taipei/dataset/detail?id=17a93557-53e0-4fa7-bdee-be7cc74c31d4"
+    },
+    {
+      "key": "stat_signed",
+      "title": "臺北市政府辦理民間參與公共建設已簽約案件統計表",
+      "changed": "2026-06-12 10:14:30",
+      "updateFreq": "每3月",
+      "rows": 6,
+      "detailUrl": "https://data.taipei/dataset/detail?id=1b03f738-db98-4c98-aff8-b76f019b526f"
+    },
+    {
+      "key": "entrusted",
+      "title": "臺北市市有財產委託經營案件明細表",
+      "changed": "2026-06-12 10:07:04",
+      "updateFreq": "每3月",
+      "rows": 156,
+      "detailUrl": "https://data.taipei/dataset/detail?id=3058983f-199d-4af0-98a7-41a82accc2fa"
+    }
+  ]
+}

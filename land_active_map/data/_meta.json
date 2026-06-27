@@ -1,0 +1,118 @@
+{
+  "fetched_at": "2026-06-27T05:51:56.652Z",
+  "source": "臺北市資料大平臺 https://data.taipei (臺北市政府財政局)",
+  "datasets": [
+    {
+      "key": "idle_land",
+      "title": "臺北市政府財政局經管市有非公用閒置土地清冊",
+      "changed": "2026-04-23 15:06:05",
+      "updateFreq": "不定期更新",
+      "rows": 69,
+      "detailUrl": "https://data.taipei/dataset/detail?id=e5e450ea-a283-470a-8659-18381671d7b8"
+    },
+    {
+      "key": "idle_building",
+      "title": "臺北市政府財政局經管市有非公用閒置建物清冊",
+      "changed": "2026-04-23 15:02:43",
+      "updateFreq": "不定期更新",
+      "rows": 1,
+      "detailUrl": "https://data.taipei/dataset/detail?id=1cebd2e1-df54-4508-97f7-3217753c6d32"
+    },
+    {
+      "key": "unused_land",
+      "title": "臺北市市有尚未利用土地供給資料清冊",
+      "changed": "2026-04-22 15:13:06",
+      "updateFreq": "每6月",
+      "rows": 87,
+      "detailUrl": "https://data.taipei/dataset/detail?id=020bc1fc-34ff-4caa-ab1b-4267bd0bf386"
+    },
+    {
+      "key": "unused_building",
+      "title": "臺北市市有尚未利用建物供給資料清冊",
+      "changed": "2026-05-13 09:18:56",
+      "updateFreq": "每6月",
+      "rows": 19,
+      "detailUrl": "https://data.taipei/dataset/detail?id=feaa5be3-0c43-4f0b-a46f-8a57cfd75d7a"
+    },
+    {
+      "key": "lease",
+      "title": "臺北市政府財政局經管市有閒置房地公開標租清冊",
+      "changed": "2026-05-25 16:10:17",
+      "updateFreq": "每1年",
+      "rows": 139,
+      "detailUrl": "https://data.taipei/dataset/detail?id=be46d539-5a32-4d12-9022-76228006b0e8"
+    },
+    {
+      "key": "sale",
+      "title": "臺北市政府財政局經管市有閒置房地公開標售清冊",
+      "changed": "2026-05-25 16:58:40",
+      "updateFreq": "不定期更新",
+      "rows": 263,
+      "detailUrl": "https://data.taipei/dataset/detail?id=44ddac08-8d2b-449f-b3a4-2e73aca55782"
+    },
+    {
+      "key": "adopt",
+      "title": "臺北市政府財政局經管市有非公用不動產公開徵求認養綠美化土地清冊",
+      "changed": "2026-04-23 15:09:11",
+      "updateFreq": "不定期更新",
+      "rows": 9,
+      "detailUrl": "https://data.taipei/dataset/detail?id=48661fd0-c2c6-4f99-b1cd-716b016dad41"
+    },
+    {
+      "key": "renewal_progress",
+      "title": "臺北市市有土地參與都市更新案件進度表",
+      "changed": "2026-01-23 16:46:10",
+      "updateFreq": "每3月",
+      "rows": 197,
+      "detailUrl": "https://data.taipei/dataset/detail?id=560b633f-4ca7-4e37-957a-53879eccf5ea"
+    },
+    {
+      "key": "renewal_lead",
+      "title": "臺北市政府財政局主導辦理都市更新案件進度表",
+      "changed": "2026-01-22 10:02:26",
+      "updateFreq": "不定期更新",
+      "rows": 7,
+      "detailUrl": "https://data.taipei/dataset/detail?id=9a241082-4bd8-49e2-ab56-bcbf8e04f51f"
+    },
+    {
+      "key": "renewal_done",
+      "title": "臺北市市有土地參與都市更新完工或結案案件表",
+      "changed": "2026-01-22 09:46:16",
+      "updateFreq": "不定期更新",
+      "rows": 74,
+      "detailUrl": "https://data.taipei/dataset/detail?id=377f9ac7-521d-4247-b552-0075012d10fe"
+    },
+    {
+      "key": "superficies",
+      "title": "臺北市政府財政局辦理市有非公用土地設定地上權案(已簽約)一覽表",
+      "changed": "2026-06-12 14:56:21",
+      "updateFreq": "不定期更新",
+      "rows": 17,
+      "detailUrl": "https://data.taipei/dataset/detail?id=547b4eb7-acd2-4eac-983e-bf0eae5d6b93"
+    },
+    {
+      "key": "mnd_coop",
+      "title": "臺北市政府財政局與國防部政治作戰局合作開發國有土地案件一覽表",
+      "changed": "2026-01-22 10:01:48",
+      "updateFreq": "每1年",
+      "rows": 5,
+      "detailUrl": "https://data.taipei/dataset/detail?id=3b1ab4e8-2d70-4f25-9ac5-a61881e32db4"
+    },
+    {
+      "key": "entrusted",
+      "title": "臺北市市有財產委託經營案件明細表",
+      "changed": "2026-06-12 10:07:04",
+      "updateFreq": "每3月",
+      "rows": 156,
+      "detailUrl": "https://data.taipei/dataset/detail?id=3058983f-199d-4af0-98a7-41a82accc2fa"
+    },
+    {
+      "key": "assets_total",
+      "title": "近5年臺北市市有財產總目錄",
+      "changed": "2026-03-20 15:14:57",
+      "updateFreq": "每1年",
+      "rows": 120,
+      "detailUrl": "https://data.taipei/dataset/detail?id=fb19bfcb-33e5-4f82-8d0e-2460152282c4"
+    }
+  ]
+}

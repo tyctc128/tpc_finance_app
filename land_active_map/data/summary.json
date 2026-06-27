@@ -1,0 +1,153 @@
+{
+ "fetched_at": "2026-06-27T05:54:50.810Z",
+ "source": "臺北市資料大平臺 data.taipei（臺北市政府財政局）",
+ "byGroup": {
+  "idle": {
+   "label": "待活化（閒置／尚未利用）",
+   "color": "#C8A04B",
+   "count": 184,
+   "area": 66486,
+   "amount": 0
+  },
+  "tender": {
+   "label": "招標處分中（標租／標售）",
+   "color": "#1C6FB0",
+   "count": 402,
+   "area": 81985.65000000004,
+   "amount": 3833347590
+  },
+  "renewal": {
+   "label": "都市更新中",
+   "color": "#7B61A8",
+   "count": 204,
+   "area": 76006.54,
+   "amount": 0
+  },
+  "active": {
+   "label": "已活化（地上權／委外／都更分回）",
+   "color": "#1d9e75",
+   "count": 251,
+   "area": 210386.26700000002,
+   "amount": 114412057111
+  }
+ },
+ "byDistrict": {
+  "中正區": {
+   "total": 138,
+   "area": 53089.81699999999,
+   "idle": 39,
+   "tender": 51,
+   "renewal": 30,
+   "active": 18
+  },
+  "大同區": {
+   "total": 50,
+   "area": 9075.83,
+   "idle": 13,
+   "tender": 3,
+   "renewal": 19,
+   "active": 15
+  },
+  "中山區": {
+   "total": 163,
+   "area": 54621.770000000026,
+   "idle": 26,
+   "tender": 103,
+   "renewal": 15,
+   "active": 19
+  },
+  "松山區": {
+   "total": 24,
+   "area": 4339.199999999999,
+   "idle": 0,
+   "tender": 13,
+   "renewal": 7,
+   "active": 4
+  },
+  "大安區": {
+   "total": 49,
+   "area": 7357.229999999999,
+   "idle": 4,
+   "tender": 23,
+   "renewal": 15,
+   "active": 7
+  },
+  "萬華區": {
+   "total": 78,
+   "area": 22892.749999999996,
+   "idle": 11,
+   "tender": 40,
+   "renewal": 20,
+   "active": 7
+  },
+  "信義區": {
+   "total": 72,
+   "area": 125312.12,
+   "idle": 4,
+   "tender": 40,
+   "renewal": 13,
+   "active": 15
+  },
+  "士林區": {
+   "total": 115,
+   "area": 31358.050000000017,
+   "idle": 14,
+   "tender": 74,
+   "renewal": 17,
+   "active": 10
+  },
+  "北投區": {
+   "total": 64,
+   "area": 21903.32,
+   "idle": 17,
+   "tender": 17,
+   "renewal": 20,
+   "active": 10
+  },
+  "內湖區": {
+   "total": 32,
+   "area": 27329.550000000003,
+   "idle": 12,
+   "tender": 2,
+   "renewal": 11,
+   "active": 7
+  },
+  "南港區": {
+   "total": 35,
+   "area": 12456.69,
+   "idle": 16,
+   "tender": 3,
+   "renewal": 11,
+   "active": 5
+  },
+  "文山區": {
+   "total": 58,
+   "area": 12173.8,
+   "idle": 28,
+   "tender": 10,
+   "renewal": 10,
+   "active": 10
+  }
+ },
+ "noDistrict": 163,
+ "assetTotal": 11629803009818,
+ "assetYear": "114",
+ "groups": {
+  "idle": {
+   "label": "待活化（閒置／尚未利用）",
+   "color": "#C8A04B"
+  },
+  "tender": {
+   "label": "招標處分中（標租／標售）",
+   "color": "#1C6FB0"
+  },
+  "renewal": {
+   "label": "都市更新中",
+   "color": "#7B61A8"
+  },
+  "active": {
+   "label": "已活化（地上權／委外／都更分回）",
+   "color": "#1d9e75"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "fetched_at": "2026-06-26T14:53:59.806Z",
+  "source": "臺北市資料大平臺 https://data.taipei (臺北市政府財政局)",
+  "datasets": [
+    {
+      "key": "debt_now",
+      "title": "公告臺北市政府最新公共債務情形",
+      "changed": "2026-06-05 14:37:44",
+      "updateFreq": "每1月",
+      "rows": 1,
+      "detailUrl": "https://data.taipei/dataset/detail?id=b1e52a76-319a-45f0-b029-3e83009406a7"
+    },
+    {
+      "key": "debt_hist",
+      "title": "自82年度起臺北市各年度債務未償餘額實際數表",
+      "changed": "2026-06-05 14:42:55",
+      "updateFreq": "每1月",
+      "rows": 49,
+      "detailUrl": "https://data.taipei/dataset/detail?id=1d3ffae4-714e-43f5-9dfe-de6c3b901617"
+    },
+    {
+      "key": "revenue_budget",
+      "title": "自101年度起臺北市政府歲入預決算比較表",
+      "changed": "2026-05-14 15:13:51",
+      "updateFreq": "不定期更新",
+      "rows": 280,
+      "detailUrl": "https://data.taipei/dataset/detail?id=a04fff0c-48d5-4b53-89f2-71aee53cbb17"
+    },
+    {
+      "key": "revenue_exec",
+      "title": "臺北市政府歲入預算執行情形",
+      "changed": "2026-05-20 11:35:29",
+      "updateFreq": "不定期更新",
+      "rows": 36,
+      "detailUrl": "https://data.taipei/dataset/detail?id=09b12b01-c562-4a0e-9aeb-93312ce57372"
+    },
+    {
+      "key": "revenue_struct",
+      "title": "臺北市政府近5年歲入結構表",
+      "changed": "2026-05-21 09:30:56",
+      "updateFreq": "不定期更新",
+      "rows": 100,
+      "detailUrl": "https://data.taipei/dataset/detail?id=7a82ba90-5e0c-4732-a21b-07a431d8c5f1"
+    },
+    {
+      "key": "spend_function",
+      "title": "臺北市政府各機關年度預算支用情形(政事別)(單位：元)",
+      "changed": "2026-03-09 10:51:49",
+      "updateFreq": "每1年",
+      "rows": 23,
+      "detailUrl": "https://data.taipei/dataset/detail?id=ca1c71ee-39f2-4bb7-9acb-159f152e1942"
+    },
+    {
+      "key": "spend_dept",
+      "title": "臺北市政府各機關年度預算支用情形(主管別)(單位：元)",
+      "changed": "2026-03-09 10:52:20",
+      "updateFreq": "每1年",
+      "rows": 28,
+      "detailUrl": "https://data.taipei/dataset/detail?id=54a42f60-84c4-419c-8510-9bab5899627f"
+    },
+    {
+      "key": "assets",
+      "title": "近5年臺北市市有財產總目錄",
+      "changed": "2026-03-20 15:14:57",
+      "updateFreq": "每1年",
+      "rows": 120,
+      "detailUrl": "https://data.taipei/dataset/detail?id=fb19bfcb-33e5-4f82-8d0e-2460152282c4"
+    }
+  ]
+}

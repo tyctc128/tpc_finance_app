@@ -1,0 +1,138 @@
+{
+ "as_of": "2026-06",
+ "note": "重點洞察與情緒判讀為建置時 AI 研判；新聞中介資料來自 Google News（台灣），均附原文連結。數據取自各資料集實際值。",
+ "insights": [
+  {
+   "tone": "pos",
+   "title": "地上權是市庫金雞母",
+   "detail": "設定地上權28案累計決標權利金約1,380億、占全部促參權利金逾九成，年土地租金20.7億。"
+  },
+  {
+   "tone": "info",
+   "title": "地上權回饋率遠高於BOT",
+   "detail": "地上權權利金約為民間投資的39%，BOT僅約5%，兩種模式回饋市庫結構差異明顯。"
+  },
+  {
+   "tone": "pos",
+   "title": "信義計畫區地標撐起權利金",
+   "detail": "權利金前段班為臺北南山廣場268.9億、臺北101 206.9億、富邦信義A25 172.9億。"
+  },
+  {
+   "tone": "pos",
+   "title": "輝達進駐北士科",
+   "detail": "輝達T17／18總部以權利金122億簽約、地上權50+20年，估創上萬職缺（輿情，2026/2）。"
+  },
+  {
+   "tone": "watch",
+   "title": "市有地處分引發監督聲音",
+   "detail": "捷運聯開宅「分批賣」與「土地財政循環」質疑、畜產續約管理費爭議，顯示活化與監督並進（輿情）。"
+  }
+ ],
+ "sentiment": {
+  "pos": 6,
+  "neu": 0,
+  "neg": 5
+ },
+ "news_source": "Google News（台灣）",
+ "news": [
+  {
+   "date": "2026-06-25",
+   "source": "經濟日報",
+   "title": "台北畜產續約案通過 市府版獲22票勝出 管理費回溯爭議成焦點",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwOWM5VE40RFRKR001bmNQT05HMS1GTnZ4RHRpY1UyZlVBRkV2M2VrMC1ERm4wRGdOdFNfOE9JZGRkdmJoS2JrZ3NxRk5ncTN3cjdzY292Z0wyUdIBX0FVX3lxTE84NGxSdWphUkpVWHh3Y1hhS09MSTZ3UE9iZHNHY1EwaWJyeEI3TkZuSlpxaFAzWVlvT1hZYnpQX004NUVmTkFDOV96VFR1LUhHczZnTHBmeHJXampCbkw4?oc=5",
+   "topic": "委外經營",
+   "sentiment": "watch",
+   "summary": "台北畜產續約案管理費回溯爭議成焦點"
+  },
+  {
+   "date": "2026-06-23",
+   "source": "好房網News",
+   "title": "北士科最後3席市有地釋出！搶進AI產業核心與輝達當鄰居",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTQWlMWWlraWNQRlltZjFZSnpQU2M5ZThJSVVMTU9Zc2UzOGtqN1lfRkE4WVVyWi05UWl4UURuSjdERGl3cUtVZFZSZmNZc1lvMFZRLVc3b2FPNVRMRUVHWG9kazRnOTBLVEx30gFwQVVfeXFMUGhwakw1UndHT3FhY0hsU2owb1MydTQzUEtqM29tcWVhVklIYmRIbHVHWUs3SHBsYjBQN1ZmT1FZcU0zRVAtNjNLWldyWkZHa2YwQXR5cWZWTlZGSjBtVkFtR2ZRUjljQlBBdG85Y0wzdQ?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "北士科最後3席市有地釋出、招商與輝達為鄰"
+  },
+  {
+   "date": "2026-05-26",
+   "source": "蕃新聞",
+   "title": "捷運越蓋越多、越依賴賣房？張文潔質疑蔣市府陷「土地財政循環」",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBncjNXbE1RVkxnb3l5MmQ5OF9BT0hudWRsLVd4X0V2Z2ZfMXg4QTNPNlBBUm9HVTFTdE5aeFc2bkJ3Zjk4ejkzQXVlQ0ZGLTVIRnc?oc=5",
+   "topic": "市有地開發",
+   "sentiment": "neg",
+   "summary": "議員質疑蔣市府陷「土地財政循環」"
+  },
+  {
+   "date": "2026-04-12",
+   "source": "自由時報",
+   "title": "北市「分批賣」捷運聯開宅挨轟短視近利 北市府：避免債留子孫",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGRkF6Wkt5X0V0NE1SMnJPa2NZQ0U4UkYxOE9aYVlqNWN4bUNlWmppblI0Qnh0Nk9uMVh1Sl9rcURJQWVMTzRLTGFBSGIzc1p6?oc=5",
+   "topic": "市有地開發",
+   "sentiment": "neg",
+   "summary": "捷運聯開宅「分批賣」挨轟短視近利"
+  },
+  {
+   "date": "2026-04-11",
+   "source": "壹蘋新聞網",
+   "title": "民團批出售「捷運聯開宅」侵蝕居住權 北市府：避免債留子孫",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WeVFmT1RfcGVQdEtfLWQxNWFLTzNCbW1fQTJqdDZXb3NsUHAxTGFBWXR1eUpuNlFaM0FGeTBCU2g4ME9QVXdLNFFuWkpLVDZoSFVYUWtDMzMwckg5Q2N5ZzY4bkotMGJ6UXFSSUNxU3pEYzVBSWtORmlXRTNwdw?oc=5",
+   "topic": "市有地開發",
+   "sentiment": "neg",
+   "summary": "民團批出售聯開宅侵蝕居住權"
+  },
+  {
+   "date": "2026-03-31",
+   "source": "UDN",
+   "title": "新北小巨蛋2年孵不出BOT案第3次流標| 大台北| 地方",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lSC1IOTF6Qk5Cd3hXa2RnRjY4TC1NbGRBdHhtRWU0T0ZQX2tncGpVcXAwc2lEY1NYZWlEalM4SXlFNmVTNk1ZRjQwN1IzaWZH?oc=5",
+   "topic": "BOT促參",
+   "sentiment": "watch",
+   "summary": "新北小巨蛋BOT第3次流標"
+  },
+  {
+   "date": "2026-03-05",
+   "source": "gov.taipei",
+   "title": "蔣市長出席信義區行政中心舊址設定地上權案上梁典禮 市有土地活化為臺北市金融商務廊道再升級",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDVSUXNiT1JLWDlaRWkwX2NUdGtLTXJ6ZUFSZVNYZlcteEYwYzNObU82QVlfbUtoTE0ybWR5ZHNTNkxnV3dDZEotNGdtQW1Ed2ROaDlmT1JmTUJoRjhVckQ3NWNfclJvYzhiVkxSUjhfa19UMlcybDhCMGJZREJCWllwRURVN1VCeEpoaUpGazR4cjQtY29HZktyU2tQOVFh?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "信義行政中心舊址地上權變身頂級商辦"
+  },
+  {
+   "date": "2026-02-12",
+   "source": "工商時報",
+   "title": "輝達與北市簽約權利金122億元地上權50＋20年總部耗資400億元創造上萬職缺- 要聞",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vQlM4VEFGUzlQanZLTDhGN2xYYmFyQ2F2SVBGRDNhUVdWcXdnRFoweFpKbEJtZV9QNVQxaFVsVW8tMmdkLV9aY0VXZnFkZHpYNEtLVHp3MmJ2bF9mN1g4?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "輝達權利金122億、地上權50+20年、總部耗資400億"
+  },
+  {
+   "date": "2026-02-11",
+   "source": "UDN",
+   "title": "輝達台灣總部落腳北士科 蔣萬安宣布完成地上權案簽約",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9udy1GNzlmTTdPVVkxVklnbENzMzBWVzVqTVp5cmpYX1RKVENYSmlxblVSLWtBQ3NvMkNaQlRlcFpLcHlxMm5Rczczckg2QWhDM3lV0gFYQVVfeXFMTmlFRXBMcnZrQzdGdS1od25jNmszU01DckZ2YnhZbURsUExuRkhfdHhTODlUeldROW16bThoLXZQU1Zmc0Jld21TdlNlMGxqQzk4blR2ZERDOA?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "輝達總部落腳北士科、完成地上權簽約"
+  },
+  {
+   "date": "2026-01-20",
+   "source": "自由時報",
+   "title": "史上第3高！凱基人壽「搶標」陸保廠C區地上權 砸101億擊退華固建設",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VZ2o4NzVIblV6ZklCbEZLOGM4QmJYNExMY1EwRVFlQ3c1QkFGd3hYUjVuMmdRYXhlZVpmZmk2b0F4N2FQcVhqQzRQUklBVm5V?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "凱基人壽101億搶標陸保廠C區、史上第3高"
+  },
+  {
+   "date": "2026-01-13",
+   "source": "UDN",
+   "title": "眾所矚目！台北市議會舊址地上權回饋北市府8層樓 下半年將招商",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KaTV6clBpSlJfYzFubjhCMFVaUjFSMWhGeDQ5OW9tX0gyVi1INmlKV2tld1M2NmxGdDlIUFZNdUpseGxEckxVZS1feS1ZLWZv0gFWQVVfeXFMUERyc2NycV9mTXZ6bGRMTW9ydGgzb3FXaWpneks5NWJKMmdTY19FZHVRXzJDUkx6NW82ZnJWeDIydGl3anVweDR4c242VFJPSlRUT19wTWc?oc=5",
+   "topic": "設定地上權",
+   "sentiment": "pos",
+   "summary": "市議會舊址地上權回饋北市府8層樓、下半年招商"
+  }
+ ]
+}

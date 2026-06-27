@@ -1,0 +1,28 @@
+/* money_healthy 專用樣式（其餘繼承 shared/tokens.css） */
+
+#kpis .kpi__sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+/* 敘事帶狀標題 */
+.band { padding: 4px 0 0; }
+.band__head {
+  margin: 0; font-size: 19px; font-weight: 500; color: var(--brand);
+  display: inline-flex; align-items: center; gap: 9px;
+}
+.band__head::before {
+  content: ""; width: 5px; height: 20px; border-radius: 3px;
+  background: var(--gold); display: inline-block;
+}
+@media (prefers-color-scheme: dark) {
+  .band__head { color: var(--brand-300); }
+}
+.band__lead {
+  margin: 6px 0 0; font-size: 13.5px; color: var(--text-2); max-width: 760px;
+}
+
+/* 家底 hero 數字卡 */
+.hero-card { display: flex; flex-direction: column; justify-content: center; }
+.hero-num {
+  font-size: 40px; font-weight: 500; color: var(--gold);
+  letter-spacing: -.02em; font-variant-numeric: tabular-nums; line-height: 1.15;
+}
+.hero-num small { font-size: 18px; color: var(--text-muted); font-weight: 400; }

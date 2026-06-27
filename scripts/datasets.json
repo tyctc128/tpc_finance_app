@@ -1,0 +1,43 @@
+{
+  "_note": "各應用對應的 data.taipei 資料集。fetch_data.mjs 會以 pid 解析 rid 並下載最新 CSV。",
+  "_source": "臺北市資料大平臺 https://data.taipei (臺北市政府財政局)",
+  "tax_dashboard": [
+    { "key": "kuaibao",        "pid": "cbb73001-5fdd-407c-a795-0115da44415c", "title": "臺北市各項稅收快報（初步數字）" },
+    { "key": "budget_cum",     "pid": "b5613a9c-8978-4fd5-a939-92af8101bf73", "title": "各項稅捐實徵淨額與預算數及上年同期比較－累計數（按月）" },
+    { "key": "district_land",  "pid": "e7ffcef2-4318-429e-9bcd-be17a8d305dd", "title": "臺北市地價稅開徵概況（按納稅義務人性別分）" },
+    { "key": "district_house", "pid": "3ef2a875-f95a-457e-84ae-9f25599663d9", "title": "臺北市房屋稅開徵概況（按行政區別／性別分）" }
+  ],
+  "bot_cases": [
+    { "key": "contracts",   "pid": "55e72e92-61ae-49e4-81f3-a6c17a07f51d", "title": "依促進民間參與公共建設法辦理之已簽約案件明細表" },
+    { "key": "superficies", "pid": "547b4eb7-acd2-4eac-983e-bf0eae5d6b93", "title": "市有非公用土地設定地上權案（已簽約）一覽表" },
+    { "key": "stat_all",    "pid": "17a93557-53e0-4fa7-bdee-be7cc74c31d4", "title": "辦理民間參與公共建設案件統計表" },
+    { "key": "stat_signed", "pid": "1b03f738-db98-4c98-aff8-b76f019b526f", "title": "辦理民間參與公共建設已簽約案件統計表" },
+    { "key": "entrusted",   "pid": "3058983f-199d-4af0-98a7-41a82accc2fa", "title": "市有財產委託經營案件明細表" }
+  ],
+  "money_healthy": [
+    { "key": "debt_now",       "pid": "b1e52a76-319a-45f0-b029-3e83009406a7", "title": "公告臺北市政府最新公共債務情形" },
+    { "key": "debt_hist",      "pid": "1d3ffae4-714e-43f5-9dfe-de6c3b901617", "title": "自82年度起臺北市各年度債務未償餘額實際數表" },
+    { "key": "revenue_budget", "pid": "a04fff0c-48d5-4b53-89f2-71aee53cbb17", "title": "自101年度起臺北市政府歲入預決算比較表" },
+    { "key": "revenue_exec",   "pid": "09b12b01-c562-4a0e-9aeb-93312ce57372", "title": "臺北市政府歲入預算執行情形" },
+    { "key": "revenue_struct", "pid": "7a82ba90-5e0c-4732-a21b-07a431d8c5f1", "title": "臺北市政府近5年歲入結構表" },
+    { "key": "spend_function", "pid": "ca1c71ee-39f2-4bb7-9acb-159f152e1942", "title": "各機關年度預算支用情形（政事別）" },
+    { "key": "spend_dept",     "pid": "54a42f60-84c4-419c-8510-9bab5899627f", "title": "各機關年度預算支用情形（主管別）" },
+    { "key": "assets",         "pid": "fb19bfcb-33e5-4f82-8d0e-2460152282c4", "title": "近5年臺北市市有財產總目錄" }
+  ],
+  "land_active_map": [
+    { "key": "idle_land",        "pid": "e5e450ea-a283-470a-8659-18381671d7b8", "title": "市有非公用閒置土地清冊" },
+    { "key": "idle_building",    "pid": "1cebd2e1-df54-4508-97f7-3217753c6d32", "title": "市有非公用閒置建物清冊" },
+    { "key": "unused_land",      "pid": "020bc1fc-34ff-4caa-ab1b-4267bd0bf386", "title": "市有尚未利用土地供給資料清冊" },
+    { "key": "unused_building",  "pid": "feaa5be3-0c43-4f0b-a46f-8a57cfd75d7a", "title": "市有尚未利用建物供給資料清冊" },
+    { "key": "lease",           "pid": "be46d539-5a32-4d12-9022-76228006b0e8", "title": "市有閒置房地公開標租清冊" },
+    { "key": "sale",            "pid": "44ddac08-8d2b-449f-b3a4-2e73aca55782", "title": "市有閒置房地公開標售清冊" },
+    { "key": "adopt",           "pid": "48661fd0-c2c6-4f99-b1cd-716b016dad41", "title": "市有非公用不動產公開徵求認養綠美化土地清冊" },
+    { "key": "renewal_progress", "pid": "560b633f-4ca7-4e37-957a-53879eccf5ea", "title": "市有土地參與都市更新案件進度表" },
+    { "key": "renewal_lead",     "pid": "9a241082-4bd8-49e2-ab56-bcbf8e04f51f", "title": "財政局主導辦理都市更新案件進度表" },
+    { "key": "renewal_done",     "pid": "377f9ac7-521d-4247-b552-0075012d10fe", "title": "市有土地參與都市更新完工或結案案件表" },
+    { "key": "superficies",     "pid": "547b4eb7-acd2-4eac-983e-bf0eae5d6b93", "title": "市有非公用土地設定地上權案（已簽約）一覽表" },
+    { "key": "mnd_coop",        "pid": "3b1ab4e8-2d70-4f25-9ac5-a61881e32db4", "title": "與國防部政治作戰局合作開發國有土地案件一覽表" },
+    { "key": "entrusted",       "pid": "3058983f-199d-4af0-98a7-41a82accc2fa", "title": "市有財產委託經營案件明細表" },
+    { "key": "assets_total",    "pid": "fb19bfcb-33e5-4f82-8d0e-2460152282c4", "title": "近5年臺北市市有財產總目錄" }
+  ]
+}
